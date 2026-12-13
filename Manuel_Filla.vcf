@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Filla;Manuel;;;
+FN:Manuel Filla
+ORG:Ampfinity Electric
+TITLE:Project Manager
+TEL;TYPE=WORK,CELL:+17057164600
+EMAIL;TYPE=WORK:m.filla@ampfinity.ca
+ADR;TYPE=WORK:;;470 N Rivermede Rd #9;Vaughan;ON;L4K 3R8;Canada
+URL:https://www.ampfinity.ca
+END:VCARD
